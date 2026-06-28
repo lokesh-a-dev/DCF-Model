@@ -1,0 +1,13 @@
+# Core (offline valuation works with just these two):
+PyYAML>=6.0
+rich>=13.0
+
+# Live data (Yahoo Finance):
+yfinance>=0.2.40
+
+# Dashboard:
+pandas>=2.0
+streamlit>=1.30
+
+# Development / testing only:
+pytest>=7.0
